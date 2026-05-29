@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ur-PK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Ad Earn Pakistan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkNavy: '#0F172A',
+                        premiumGold: '#B48629',
+                        easyGreen: '#008E5C',
+                        jazzRed: '#E21B23'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #FFFFFF;
+            color: #333;
+        }
+        .gold-text {
+            color: #B48629;
+            font-weight: bold;
+        }
+        .divider {
+            height: 2px;
+            width: 70px;
+            background: #B48629;
+            margin: 1rem auto 2rem;
+        }
+
+        /* ===== ANIMATION STYLES ===== */
+        .animation-box {
+            width: 100%;
+            max-width: 400px;
+            height: 220px;
+            margin: 20px auto;
+            border: 2px solid #B48629;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 15px;
+        }
+
+        /* Working on Laptop Animation */
+        .worker {
+            position: absolute;
+            bottom: 20px;
+            left: 50px;
+            animation: upDown 3s ease-in-out infinite alternate;
+        }
+        .laptop {
+            width: 80px;
+            height: 50px;
+            background: #333;
+            border-radius: 5px;
+            position: relative;
+        }
+        .screen {
+            width: 70px;
+            height: 38px;
+            background: #008E5C;
+            margin: 5px auto;
+            border-radius: 2px;
+            animation: glow 2s linear infinite alternate;
+        }
+        .keyboard {
+            width: 80px;
+            height: 5px;
+            background: #222;
+            border-radius: 0 0 3px 3px;
+        }
+
+        /* Ad Watching Animation */
+        .ad-screen {
+            position: absolute;
+            top: 40px;
+            right: 60px;
+            width: 70px;
+            height: 90px;
+            background: #E21B23;
+            border-radius: 8px;
+            animation: pulse 1.5s ease-in-out infinite alternate;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        /* Coin/Money Animation */
+        .coin {
+            position: absolute;
+            top: 20px;
+            left: 100px;
+            width: 25px;
+            height: 25px;
+            background: #B48629;
+            border-radius: 50%;
+            animation: float 4s ease-in-out infinite;
+        }
+        .coin::after {
+            content: "Rs";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        /* Mobile Work Animation */
+        .mobile {
+            position: absolute;
+            bottom: 30px;
+            right: 80px;
+            width: 25px;
+            height: 45px;
+            background: #0F172A;
+            border-radius: 5px;
+            animation: shake 2s ease-in-out infinite alternate;
+        }
+        .mobile-screen {
+            width: 19px;
+            height: 33px;
+            background: #008E5C;
+            margin: 4px auto;
+            border-radius: 1px;
+        }
+
+        /* Keyframes */
+        @keyframes upDown {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-8px); }
+        }
+        @keyframes glow {
+            0% { background-color: #008E5C; }
+            100% { background-color: #00b878; }
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(180deg); }
+        }
+        @keyframes shake {
+            0% { transform: rotate(-3deg); }
+            100% { transform: rotate(3deg); }
+        }
+
+        /* Page Switch */
+        .page { display: none; }
+        .page.active { display: block; }
+    </style>
+</head>
+<body>
+
+<!-- ======================================
+         PAGE 1: MAIN WEBSITE
+====================================== -->
+<div id="mainPage" class="page active">
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-[#0F172A] to-[#1E3A8A] text-white pt-20 pb-16">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-5xl font-bold mb-3">
+      WATCH ADS • EARN <span class="gold-text">REAL CASH</span>
+    </h2>
+    <div class="divider"></div>
+    <p class="text-lg md:text-xl mb-8">
+      <span class="bg-[#B48629] px-6 py-2 rounded-lg">1 AD = 1 PKR • UNLIMITED</span>
+    </p>
+
+    <!-- ✅ WORK ANIMATION INSTEAD OF PICTURES -->
+    <div class="animation-box">
+        <!-- Laptop Worker -->
+        <div class="worker">
+            <div class="laptop">
+                <div class="screen"></div>
+                <div class="keyboard"></div>
+            </div>
+        </div>
+        <!-- Ad Screen -->
+        <div class="ad-screen">AD</div>
+        <!-- Floating Coins -->
+        <div class="coin" style="left:120px; animation-delay:0s;"></div>
+        <div class="coin" style="left:150px; animation-delay:1s;"></div>
+        <div class="coin" style="left:180px; animation-delay:2s;"></div>
+        <!-- Mobile Work -->
+        <div class="mobile"></div>
+    </div>
+
+    <p class="text-base mt-8 mb-6">
+      Withdraw via <span class="text-[#008E5C] font-bold">EasyPaisa</span> or <span class="text-[#E21B23] font-bold">JazzCash</span> <br>
+      <small>Enter your number below & we will send money to you</small>
+    </p>
+    <a href="#dashboard" class="bg-white text-[#0F172A] font-bold px-8 py-3 rounded-lg inline-block">
+      START EARNING
+    </a>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="py-12 bg-gray-50">
+  <div class="container mx-auto px-4 text-center">
+    <h3 class="text-2xl md:text-4xl font-bold text-[#0F172A] mb-3">How It Works</h3>
+    <div class="divider"></div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="w-12 h-12 bg-[#0F172A] text-white rounded-full flex items-center justify-center mx-auto mb-4">1</div>
+        <h4 class="font-bold mb-2">Watch Ad</h4>
+        <p class="text-gray-600">30 second video</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="w-12 h-12 bg-[#0F172A] text-white rounded-full flex items-center justify-center mx-auto mb-4">2</div>
+        <h4 class="font-bold mb-2">Get +1 PKR</h4>
+        <p class="text-gray-600">Instant credit</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="w-12 h-12 bg-[#0F172A] text-white rounded-full flex items-center justify-center mx-auto mb-4">3</div>
+        <h4 class="font-bold mb-2">Withdraw</h4>
+        <p class="text-gray-600">Enter EasyPaisa / JazzCash number & get payment</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Dashboard -->
+<section id="dashboard" class="py-12">
+  <div class="container mx-auto px-4 max-w-2xl">
+    <h3 class="text-2xl md:text-4xl font-bold text-center text-[#0F172A] mb-3">Your Dashboard</h3>
+    <div class="divider"></div>
+    <div class="bg-gray-50 rounded-xl shadow p-6">
+      <div class="bg-[#0F172A] text-white p-4 rounded-lg flex justify-between mb-6">
+        <span>Balance</span>
+        <span class="text-[#B48629] font-bold text-xl">Rs. <span id="bal">0.00</span></span>
+      </div>
+      <div class="space-y-4 mb-6">
+        <p class="flex justify-between"><span>Ads Watched:</span> <span id="ads">0</span></p>
+        <p class="flex justify-between"><span>Total Earned:</span> <span id="total">0</span></p>
+      </div>
+      <button id="startBtn" onclick="startAd()" class="w-full bg-[#0F172A] text-white py-3 rounded-lg mb-3">▶️ WATCH AD +1</button>
+      <p id="timer" class="text-red-600 text-center hidden">Wait: <span id="time">30</span>s</p>
+
+      <!-- Only EasyPaisa & JazzCash -->
+      <div class="mt-6 p-4 border rounded-lg bg-white">
+        <h4 class="font-bold text-center mb-3 text-[#0F172A]">Withdraw Your Earnings</h4>
+        
+        <label class="block text-sm font-semibold mb-1 text-[#008E5C]">EasyPaisa Number</label>
+        <input type="text" id="epNum" placeholder="" class="w-full p-2 border mb-3 rounded">
+
+        <label class="block text-sm font-semibold mb-1 text-[#E21B23]">JazzCash Number</label>
+        <input type="text" id="jcNum" placeholder="" class="w-full p-2 border mb-3 rounded">
+
+        <button onclick="sendRequest()" class="w-full bg-[#B48629] text-white py-3 rounded-lg mt-2">SEND REQUEST</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Admin Login Section -->
+<section id="adminLogin" class="py-12 bg-gray-50">
+  <div class="container mx-auto px-4 max-w-md">
+    <h3 class="text-2xl md:text-4xl font-bold text-center text-[#0F172A] mb-3">Admin Panel</h3>
+    <div class="divider"></div>
+    <div class="bg-white rounded-xl shadow p-6">
+      
+      <!-- Secret - No Hints -->
+      <label class="block text-sm font-semibold mb-1">Password</label>
+      <input type="password" id="pass" placeholder="" class="w-full p-3 border rounded mb-3">
+      
+      <label class="block text-sm font-semibold mb-1">Name</label>
+      <input type="text" id="adminName" placeholder="" class="w-full p-3 border rounded mb-3">
+      
+      <button onclick="openAdminPage()" class="w-full bg-[#0F172A] text-white py-3 rounded">LOGIN</button>
+    </div>
+  </div>
+</section>
+
+</div>
+<!-- ======================================
+         END OF MAIN PAGE
+====================================== -->
+
+
+<!-- ======================================
+         PAGE 2: ADMIN PAGE (OPENS AFTER LOGIN)
+====================================== -->
+<div id="adminPage" class="page">
+
+<section class="bg-[#0F172A] text-white py-6">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold">ADMIN DASHBOARD</h2>
+    <p class="text-[#B48629] mt-1">Welcome Omar Butt</p>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="container mx-auto px-4 max-w-3xl">
+    <h3 class="text-2xl font-bold text-center text-[#0F172A] mb-3">All Withdrawal Requests</h3>
+    <div class="divider"></div>
+
+    <button onclick="backToMain()" class="mb-6 bg-[#B48629] text-white px-4 py-2 rounded">← Back to Website</button>
+
+    <div id="requestsList" class="space-y-4">
+      <!-- Requests will show here -->
+    </div>
+  </div>
+</section>
+
+</div>
+<!-- ======================================
+         END OF ADMIN PAGE
+====================================== -->
+
+
+<script>
+let bal = 0, ads = 0, total = 0;
+let requests = [];
+
+function startAd() {
+  const btn = document.getElementById('startBtn');
+  const timer = document.getElementById('timer');
+  btn.disabled = true;
+  timer.classList.remove('hidden');
+  let t = 30;
+  document.getElementById('time').innerText = t;
+  
+  const int = setInterval(() => {
+    t--;
+    document.getElementById('time').innerText = t;
+    if(t <= 0) {
+      clearInterval(int);
+      bal++; ads++; total++;
+      document.getElementById('bal').innerText = bal + ".00";
+      document.getElementById('ads').innerText = ads;
+      document.getElementById('total').innerText = total;
+      btn.disabled = false;
+      timer.classList.add('hidden');
+      alert("✅ +1 Rupee Added!");
+    }
+  }, 1000);
+}
+
+function sendRequest() {
+  let ep = document.getElementById('epNum').value.trim();
+  let jc = document.getElementById('jcNum').value.trim();
+
+  if(!ep && !jc) {
+    alert("❌ Please enter at least one number (EasyPaisa or JazzCash)");
+    return;
+  }
+  if(bal < 1) {
+    alert("❌ Earn at least Rs.1 first!");
+    return;
+  }
+
+  let req = {
+    amount: bal,
+    easypaisa: ep || "Not Provided",
+    jazzcash: jc || "Not Provided",
+    date: new Date().toLocaleString()
+  };
+  requests.push(req);
+  bal = 0;
+  document.getElementById('bal').innerText = "0.00";
+  
+  alert("✅ Request Sent! We will send money to your number soon.");
+  document.getElementById('epNum').value = "";
+  document.getElementById('jcNum').value = "";
+}
+
+// Open Admin Page if correct details
+function openAdminPage() {
+  const p = document.getElementById('pass').value.trim();
+  const name = document.getElementById('adminName').value.trim();
+
+  if(p === "134678" && name === "Omar Butt") {
+    // Hide main page, show admin page
+    document.getElementById('mainPage').classList.remove('active');
+    document.getElementById('adminPage').classList.add('active');
+    showRequests();
+  } else {
+    alert("❌ Access Denied!");
+  }
+}
+
+// Back to Main Website
+function backToMain() {
+  document.getElementById('adminPage').classList.remove('active');
+  document.getElementById('mainPage').classList.add('active');
+}
+
+// Show all requests on admin page
+function showRequests() {
+  let list = document.getElementById('requestsList');
+  list.innerHTML = "";
+  
+  if(requests.length === 0) {
+    list.innerHTML = "<p class='text-center text-gray-600'>No requests yet</p>";
+    return;
+  }
+
+  requests.forEach((r,i) => {
+    list.innerHTML += `
+    <div class='p-4 border rounded-lg shadow-sm bg-white'>
+      <p><b>Request #${i+1}</b></p>
+      <p class='mt-1'>Amount: Rs.${r.amount}</p>
+      <p>EasyPaisa: ${r.easypaisa}</p>
+      <p>JazzCash: ${r.jazzcash}</p>
+      <p class='text-xs text-gray-500 mt-1'>${r.date}</p>
+    </div>
+    `;
+  });
+}
+</script>
+
+</body>
+</html>
